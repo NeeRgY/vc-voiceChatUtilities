@@ -18,7 +18,7 @@ This is a maintained fork of [D3SOX/vc-voiceChatUtilities](https://github.com/D3
 
 # Installation
 
-If you don't know how to install userplugins in the first place please see the manual [Vencord installation guide](https://docs.vencord.dev/installing/).
+If you don't know how to install userplugins in the first place please see the manual [Vencord installation guide](https://docs.vencord.dev/installing/) and [Vencord Custom Plugin installation](https://docs.vencord.dev/installing/custom-plugins/)
 
 > [!TIP]
 > There's also [this video by Syncxv](https://youtu.be/8wexjSo8fNw) which shows how to install a userplugin on Windows.
@@ -27,6 +27,6 @@ If you don't know how to install userplugins in the first place please see the m
 Clone the repository inside your Vencord `src/userplugins` folder (create the `userplugins` folder if it doesn't exist)
 ```bash
 cd Vencord/src/userplugins
-git clone https://github.com/D3SOX/vc-pluginName
+git clone https://github.com/NeeRgY/vc-voiceChatUtilities
 pnpm build
 ````
